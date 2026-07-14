@@ -1,0 +1,7 @@
+target/
+build/
+sources.txt
+*.class
+.idea/
+*.iml
+.vscode/
